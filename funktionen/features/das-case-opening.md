@@ -64,6 +64,8 @@ Gewinne, welche nicht abgeholt werden können – weil während des Öffnens die
 
 {% hint style="info" %}
 Ein Tutorial, welches zur Einführung des In-Game Stores erstellt wurde, findet ihr hier: [https://www.youtube.com/watch?v=GbdzHlwIcuY](https://www.youtube.com/watch?v=GbdzHlwIcuY). Bitte beachtet, dass die im Video genannte Aktion zur Verknüpfung beendet ist.
+
+Der In-Game-Store ist aktuell außerdem erst ab dem Rang **Ultra** verfügbar. 
 {% endhint %}
 
 **Wichtig:** Eine Abbuchung erfolgt **nur nach eurer Bestätigung** des jeweiligen Kaufs.
