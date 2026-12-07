@@ -29,9 +29,9 @@ Zwischen zwei Einlösungen musst du **5 Sekunden** warten. Auch `/unbreakable se
 
 ## Einschränkungen
 
-* Nicht jedes Item kann unzerstörbar gemacht werden. Passt das Item nicht, bleibt dein Token erhalten.
-* Ein Item, das schon unzerstörbar ist, kannst du nicht noch einmal belegen.
-* Wechselt das Item in der Hand, bevor der Token gesetzt ist, wird der Token zurückerstattet.
+- Nicht jedes Item kann unzerstörbar gemacht werden. Passt das Item nicht, bleibt dein Token erhalten. Erlaubt sind Schwerter, Spitzhacken, Äxte, Schaufeln, Hacken, Rüstung, Schere, Bogen und Angel.
+- Ein Item, das schon unzerstörbar ist, kannst du nicht noch einmal belegen.
+- Wechselt das Item in der Hand, bevor der Token gesetzt ist, wird der Token zurückerstattet.
 
 {% hint style="danger" %}
 Schlägt das Einlösen fehl, wende dich an den Support. Lege den Token nicht erneut ein, bevor der Fehler geklärt ist.
