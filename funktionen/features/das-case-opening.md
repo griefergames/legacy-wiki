@@ -61,6 +61,7 @@ Gewinne, welche nicht abgeholt werden können – weil während des Öffnens die
 2. Wählt im In-Game Store die gewünschten Kristalle oder Kisten aus.
 3. Bestätigt den Kauf.
 4. Der im Shop angezeigte Betrag wird anschließend über das hinterlegte Zahlungsmittel abgebucht.
+5. (Bei Käufen als Kristall-Item: Das Kristallpaket Item muss über `/ggshopdelivery` abgeholt werden.)
 
 {% hint style="info" %}
 Ein Tutorial, welches zur Einführung des In-Game Stores erstellt wurde, findet ihr hier: [https://www.youtube.com/watch?v=GbdzHlwIcuY](https://www.youtube.com/watch?v=GbdzHlwIcuY). Bitte beachtet, dass die im Video genannte Aktion zur Verknüpfung beendet ist.
